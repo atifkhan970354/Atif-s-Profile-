@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07111f"><meta name="description" content="Gaming profile and creator portfolio">
+<title>PLAYER PROFILE // ONLINE</title>
+<style>
+:root{--bg:#07111f;--panel:rgba(13,29,49,.78);--line:rgba(91,180,255,.2);--blue:#39a9ff;--cyan:#76e2ff;--text:#eaf6ff;--muted:#91a9bf;--shadow:0 20px 70px #0008}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(ellipse at 15% 15%,#073a68 0,transparent 40%),radial-gradient(ellipse at 85% 25%,#102b5a 0,transparent 36%),linear-gradient(145deg,#050b15,#071a2b 55%,#06101c)}
+#ambient{position:fixed;inset:0;z-index:-2;pointer-events:none;overflow:hidden}.orb{position:absolute;width:32vw;height:32vw;min-width:180px;min-height:180px;border-radius:50%;filter:blur(65px);opacity:.17;background:#168bff;animation:drift 18s ease-in-out infinite alternate}.orb:nth-child(1){left:-10%;top:8%}.orb:nth-child(2){right:-12%;top:42%;background:#00d5ff;animation-delay:-7s}.orb:nth-child(3){left:38%;bottom:-23%;background:#315bff;animation-delay:-12s}
+@keyframes drift{to{transform:translate3d(9vw,-6vh,0) scale(1.25)}}@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes pulse{50%{box-shadow:0 0 0 9px #39a9ff12,0 0 42px #39a9ff66}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes sheen{to{background-position:200% center}}
+body.reduce-motion *,body.reduce-motion *:before{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+header{position:sticky;top:0;z-index:20;backdrop-filter:blur(16px);background:#06111dcc;border-bottom:1px solid var(--line)}
+.nav{max-width:1120px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:900;letter-spacing:.13em;font-size:12px;color:#dff5ff}.brand b{color:var(--blue)}.navlinks{display:flex;gap:18px;align-items:center}.navlinks a{font-size:12px;color:var(--muted);text-decoration:none}.navlinks a:hover{color:white}
+button,.btn{border:1px solid var(--line);background:#102b46;color:var(--text);padding:10px 14px;border-radius:12px;font-weight:700;cursor:pointer;transition:transform .2s,border-color .2s,background .2s;font:inherit}button:hover,.btn:hover{transform:translateY(-2px);border-color:#55baff;background:#153b60}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}.primary{background:linear-gradient(110deg,#087ed1,#19b7e8);border:0;color:#001522;box-shadow:0 8px 28px #078bd544}.quiet{background:transparent}.small{font-size:12px;padding:8px 11px}
+main{max-width:1120px;margin:auto;padding:42px 20px 90px}.hero{text-align:center;padding:50px 0 38px;animation:rise .8s both}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:.28em;font-weight:800}.avatar-wrap{width:174px;height:174px;margin:22px auto 18px;position:relative;display:grid;place-items:center}.avatar-wrap:before{content:"";position:absolute;inset:-9px;border-radius:50%;border:1px solid #4cbcff88;box-shadow:0 0 35px #168bff55;animation:pulse 3.4s ease-in-out infinite}.avatar-wrap:after{content:"";position:absolute;inset:-15px;border-radius:50%;border:1px dashed #75d8ff66;animation:spin 32s linear infinite}.avatar{width:100%;height:100%;border-radius:50%;object-fit:cover;border:4px solid #bcecff;background:linear-gradient(135deg,#164c7a,#07111f);box-shadow:0 15px 55px #0009}.avatar-fallback{font-size:52px;font-weight:900;color:#a9e5ff}.hero h1{font-size:clamp(32px,7vw,66px);line-height:1.02;margin:12px 0 10px;letter-spacing:-.045em}.gradient{background:linear-gradient(90deg,#fff,#70d5ff,#3e9dff,#fff);background-size:200%;color:transparent;background-clip:text;animation:sheen 8s linear infinite}.subtitle{color:var(--muted);max-width:600px;margin:0 auto 20px}.chips{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}.chip{border:1px solid var(--line);background:#0b2137a8;color:#b8e8ff;padding:6px 11px;border-radius:999px;font-size:11px}
+.section{margin:35px 0;animation:rise .7s both}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:14px}.section h2{font-size:20px;margin:0;letter-spacing:-.02em}.section-head p{margin:3px 0 0;color:var(--muted);font-size:12px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:19px;padding:20px;box-shadow:var(--shadow);backdrop-filter:blur(12px);min-width:0}.panel h3{margin:0 0 7px;font-size:15px}.panel p{color:var(--muted);margin:0;white-space:pre-wrap;overflow-wrap:anywhere}.headline-card{position:relative;overflow:hidden}.headline-card:before{content:"";position:absolute;top:0;left:0;width:3px;height:100%;background:linear-gradient(var(--blue),transparent)}.headline-card .tag{font-size:10px;color:var(--cyan);letter-spacing:.14em;text-transform:uppercase}.socials{display:flex;flex-wrap:wrap;gap:10px}.social{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--text);padding:12px 14px;border:1px solid var(--line);background:#0a1d31;border-radius:14px;min-width:130px;flex:1}.social span{font-size:11px;color:var(--muted);display:block}.social strong{font-size:13px;overflow-wrap:anywhere}
+footer{text-align:center;color:#6f8ba4;font-size:11px;padding:25px;border-top:1px solid var(--line)}
+#adminOverlay{position:fixed;inset:0;background:#020812d9;z-index:50;display:none;overflow:auto;padding:20px;backdrop-filter:blur(12px)}#adminOverlay.open{display:block}.modal{max-width:850px;margin:3vh auto;background:#091a2c;border:1px solid #3b9bda66;border-radius:22px;padding:22px;box-shadow:0 30px 100px #000b}.modal-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.modal h2{margin:0}.admin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:11px;color:#a9c9df;font-weight:700}.field input,.field textarea{width:100%;border:1px solid #244a69;background:#061321;color:white;border-radius:10px;padding:11px;font:inherit;min-width:0}.field textarea{min-height:90px;resize:vertical}.admin-tabs{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0}.admin-tabs button.active{background:#0d78b9;border-color:#49baff}.admin-pane{display:none}.admin-pane.active{display:block}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.item-row{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid var(--line);padding:11px;border-radius:12px;margin:8px 0}.item-row div{min-width:0}.item-row strong{display:block;overflow-wrap:anywhere}.item-row small{color:var(--muted)}.notice{color:#9ec8e6;font-size:12px;padding:10px 12px;background:#0b2740;border-radius:10px;margin:12px 0}.hidden{display:none!important}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#d9f5ff;color:#001725;padding:10px 16px;border-radius:999px;font-size:12px;font-weight:800;z-index:90;display:none;max-width:90%;text-align:center}
+@media(max-width:680px){main{padding:24px 14px 65px}.nav{padding:10px 14px}.navlinks{gap:10px}.navlinks a{display:none}.hero{padding:38px 0 25px}.avatar-wrap{width:144px;height:144px}.grid,.admin-grid{grid-template-columns:1fr}.panel{padding:16px}.modal{padding:16px;margin:0 auto}.section{margin:27px 0}.field.full{grid-column:auto}.item-row{align-items:flex-start}.nav .brand{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*,*:before{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
+/* CINEMATIC PROFILE SKIN */
+:root{--bg:#17191c;--panel:rgba(225,230,235,.14);--line:rgba(255,255,255,.23);--blue:#dcecff;--cyan:#fff;--text:#fff;--muted:#d0d2d5;--shadow:0 18px 55px #0005}
+body{background:#202225;color:#fff;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial}
+body:before{background:linear-gradient(180deg,#686a6b 0%,#484a4b 38%,#242629 100%)}
+#ambient{opacity:.8;background:
+ radial-gradient(2px 2px at 8% 18%,#fff 99%,transparent 100%),
+ radial-gradient(2px 2px at 22% 31%,#fff 99%,transparent 100%),
+ radial-gradient(2px 2px at 48% 12%,#fff 99%,transparent 100%),
+ radial-gradient(2px 2px at 77% 26%,#fff 99%,transparent 100%),
+ radial-gradient(2px 2px at 91% 14%,#fff 99%,transparent 100%),
+ radial-gradient(1.5px 1.5px at 65% 52%,#fff 99%,transparent 100%);background-size:100% 100%}
+.orb{background:#dce5ec;opacity:.06;filter:blur(85px)}
+header{background:#17191c;border-bottom:1px solid #ffffff13}
+.nav{max-width:760px}.brand{letter-spacing:.16em;color:#fff}.brand b{color:#ddd}
+.navlinks a{color:#c5c7c9}
+main{max-width:760px;padding:38px 20px 70px}
+.hero{padding:74px 0 26px}
+.eyebrow{color:#e9e9e9;letter-spacing:.24em}
+.avatar-wrap{width:184px;height:184px;margin:18px auto 25px}
+.avatar-wrap:before{inset:-8px;border:2px solid #e6e6e6aa;box-shadow:0 0 0 5px #ffffff14,0 0 28px #fff3;animation:pulse 4s ease-in-out infinite}
+.avatar-wrap:after{inset:-13px;border:1px dashed #ffffff80;animation:spin 42s linear infinite}
+.avatar{border:3px solid #f4f4f4;box-shadow:0 12px 38px #0008;filter:grayscale(100%)}
+.avatar-fallback{color:#fff;background:linear-gradient(145deg,#5d6267,#151719);width:100%;height:100%;border-radius:50%;display:grid;place-items:center}
+.hero h1{font-size:clamp(40px,9vw,68px);font-weight:400;letter-spacing:.01em;margin:12px 0 22px;text-transform:uppercase}
+.gradient{background:linear-gradient(90deg,#fff,#d7d7d7,#fff);background-size:200%;color:transparent;background-clip:text}
+.subtitle{font-size:16px;color:#f0f0f0;margin-bottom:22px}
+.chips{display:none}
+.location-line{display:flex;justify-content:center;align-items:center;gap:9px;font-size:16px;color:#f5f5f5;margin:4px auto 30px}
+.location-line .pin{font-size:21px}
+.profile-glass{display:flex;align-items:center;gap:17px;text-align:left;max-width:590px;margin:0 auto;padding:17px 20px;border:1px solid #ffffff38;border-radius:34px;background:linear-gradient(130deg,#ffffff24,#ffffff0c);box-shadow:0 15px 50px #0003;backdrop-filter:blur(12px)}
+.mini-avatar{width:86px;height:86px;flex:0 0 86px;border-radius:50%;object-fit:cover;border:2px solid #ffffff80;filter:grayscale(100%);background:#555}
+.profile-glass .mini-fallback{display:grid;place-items:center;color:#fff;font-size:27px;font-weight:800}
+.profile-meta{min-width:0;flex:1}.profile-meta .handle{font-size:clamp(19px,4vw,28px);font-weight:650;overflow-wrap:anywhere}
+.profile-meta .mood{font-size:14px;color:#e0e0e0;margin-top:4px;overflow-wrap:anywhere}
+.profile-meta .status{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:3px 10px;background:#ffffff22;color:#fff;font-size:11px;margin-left:5px;vertical-align:middle}
+.status-dot{width:9px;height:9px;border-radius:50%;background:#34d17b;display:inline-block;box-shadow:0 0 10px #34d17b88}
+.section{margin:34px 0}.section h2{color:#fff}
+.panel{background:rgba(255,255,255,.11);border:1px solid #ffffff25;box-shadow:0 12px 40px #0002;backdrop-filter:blur(10px)}
+.panel p{color:#e0e0e0}.headline-card:before{background:linear-gradient(#fff,transparent)}
+.socials{justify-content:center;gap:14px;margin-top:8px}
+.social{flex:0 1 auto;min-width:62px;width:68px;height:68px;justify-content:center;border:0;border-radius:20px;background:#ffffffed;color:#25272a;box-shadow:0 8px 28px #0003;padding:10px;transition:transform .22s,box-shadow .22s}
+.social:hover{transform:translateY(-5px) scale(1.04);background:#fff;box-shadow:0 12px 32px #0005}
+.social .social-symbol{font-size:26px;font-weight:900;line-height:1;color:#292b2e}
+.social strong,.social span{display:none}
+.viewer-count{display:flex;align-items:center;gap:9px;color:#fff;font-size:17px;margin:25px 0 0 4px}
+.viewer-count .eye{font-size:24px}.viewer-count strong{font-weight:600}
+footer{border-color:#ffffff18;color:#c4c7c9}
+#adminOverlay{background:#090b0edb}
+@media(max-width:680px){main{padding:25px 16px 60px}.hero{padding:64px 0 22px}.avatar-wrap{width:154px;height:154px}.profile-glass{border-radius:27px;padding:14px 15px;gap:13px}.mini-avatar{width:72px;height:72px;flex-basis:72px}.location-line{margin-bottom:25px;font-size:15px}.social{width:61px;height:61px;border-radius:18px}.viewer-count{margin-top:22px}}
+
+</style>
+</head>
+<body>
+<div id="ambient"><i class="orb"></i><i class="orb"></i><i class="orb"></i></div>
+<header><nav class="nav"><div class="brand">PLAYER<span><b>_</b>PROFILE</span></div><div class="navlinks"><a href="#about">ABOUT</a><a href="#headlines">HEADLINES</a><a href="#socials">SOCIALS</a></div><button class="small quiet" id="adminOpen">ADMIN ACCESS</button></nav></header>
+<main>
+<section class="hero" id="about">
+<div class="eyebrow">PLAYER PROFILE / DIGITAL HQ</div>
+<div class="avatar-wrap"><img class="avatar" id="avatar" alt="Profile picture" src="" onerror="this.style.display='none';document.getElementById('avatarFallback').classList.remove('hidden')"><div id="avatarFallback" class="avatar-fallback hidden">P</div></div>
+<h1 class="gradient" id="displayName">YOUR GAMING NAME</h1>
+<p class="subtitle" id="bio">A player. A creator. A story still being written.</p>
+<div class="location-line"><span class="pin">⌖</span><span id="locationText">Your location</span></div>
+<div class="profile-glass">
+<img class="mini-avatar" id="miniAvatar" alt="" src="">
+<div class="mini-avatar mini-fallback hidden" id="miniFallback">P</div>
+<div class="profile-meta"><div class="handle"><span id="handleText">yourusername</span> <span class="status"><i class="status-dot"></i><span id="statusText">ONLINE</span></span></div><div class="mood" id="moodText">Your short status or personal motto goes here.</div></div>
+</div>
+<div class="chips"><span class="chip" id="gameChip">GAMING PROFILE</span><span class="chip" id="experienceChip">EXPERIENCE: ADD YOUR JOURNEY</span></div>
+</section>
+<section class="section"><div class="section-head"><div><h2>Player Overview</h2><p>A quick look at the profile</p></div></div><div class="grid">
+<article class="panel"><h3>Gaming Experience</h3><p id="experience">Add your games, roles, teams, milestones and experience here.</p></article>
+<article class="panel"><h3>About Me</h3><p id="aboutText">Your introduction will appear here.</p></article>
+</div></section>
+<section class="section" id="headlines"><div class="section-head"><div><h2>Featured Headlines</h2><p>Updates, achievements and moments that matter</p></div></div><div class="grid" id="headlineList"></div></section>
+<section class="section" id="socials"><div class="section-head"><div><h2>Find Me Online</h2><p>Official social profiles and gaming IDs</p></div></div><div class="socials" id="socialList"></div>
+<div class="viewer-count"><span class="eye">◉</span><strong id="viewerCount">—</strong><span>views</span></div>
+</section>
+</main>
+<footer>PLAYER PROFILE SYSTEM <span>•</span> BUILT FOR PERFORMANCE <span>•</span> <span id="year"></span></footer>
+
+<div id="adminOverlay" role="dialog" aria-modal="true" aria-label="Admin control panel">
+<div class="modal"><div class="modal-head"><div><div class="eyebrow">CONTROL CENTER</div><h2>Admin Panel</h2></div><button id="closeAdmin" class="quiet">✕</button></div>
+<div id="authArea"><p class="notice" id="authNotice">Sign in to manage your profile. For the first administrator, use the one-time bootstrap code configured by the site owner.</p>
+<div class="admin-grid">
+<div class="field"><label>Email</label><input id="authEmail" type="email" autocomplete="username" placeholder="admin@example.com"></div>
+<div class="field"><label>Password</label><input id="authPassword" type="password" autocomplete="current-password" placeholder="Your password"></div>
+<div class="field full" id="bootstrapField"><label>One-time first-admin setup code</label><input id="bootstrapCode" type="password" autocomplete="off" placeholder="Provided by site owner"></div>
+</div><div class="actions"><button class="primary" id="signIn">Sign in</button><button id="createAdmin">Create first admin</button></div></div>
+<div id="dashboard" class="hidden">
+<div class="notice" id="adminStatus">Authenticated administrator. Changes sync online.</div>
+<div class="admin-tabs"><button class="small active" data-tab="profile">Profile</button><button class="small" data-tab="social">IDs & Links</button><button class="small" data-tab="headlinesTab">Headlines</button><button class="small" data-tab="media">DP & Background</button></div>
+<div class="admin-pane active" id="pane-profile"><div class="admin-grid">
+<div class="field"><label>Display name</label><input id="fName"></div><div class="field"><label>Short tagline</label><input id="fBio"></div>
+<div class="field"><label>Main game / role</label><input id="fGame"></div><div class="field"><label>Experience badge</label><input id="fExpBadge"></div>
+<div class="field"><label>Profile handle / Discord name</label><input id="fHandle"></div>
+<div class="field"><label>Location text</label><input id="fLocation" placeholder="City, Region"></div>
+<div class="field"><label>Status label</label><input id="fStatus" placeholder="ONLINE"></div>
+<div class="field full"><label>Short status / mood line</label><input id="fMood" placeholder="A short line under your username"></div>
+<div class="field full"><label>Gaming experience</label><textarea id="fExperience"></textarea></div><div class="field full"><label>About me</label><textarea id="fAbout"></textarea></div>
+</div><div class="actions"><button class="primary" id="saveProfile">Save profile</button></div></div>
+<div class="admin-pane" id="pane-social"><div id="socialFields" class="admin-grid"></div><div class="actions"><button class="primary" id="saveSocial">Save IDs & links</button><button id="addSocial">Add custom ID</button></div></div>
+<div class="admin-pane" id="pane-headlinesTab"><div id="headlineEditor"></div><div class="admin-grid">
+<div class="field"><label>Headline title</label><input id="hTitle" placeholder="Tournament achievement"></div><div class="field"><label>Category</label><input id="hCategory" placeholder="ACHIEVEMENT"></div><div class="field full"><label>Content</label><textarea id="hContent" placeholder="Write the headline details..."></textarea></div>
+</div><div class="actions"><button class="primary" id="addHeadline">Add headline</button><button id="cancelHeadline" class="hidden">Cancel edit</button></div></div>
+<div class="admin-pane" id="pane-media"><div class="notice">Choose any image or GIF from your device. Large files are resized/compressed before upload. For animated backgrounds, use a small GIF. Video backgrounds are intentionally disabled for low-end performance.</div>
+<div class="admin-grid"><div class="field"><label>Profile picture (image / GIF)</label><input id="dpFile" type="file" accept="image/*"></div><div class="field"><label>Background (image / GIF)</label><input id="bgFile" type="file" accept="image/*"></div></div>
+<div class="actions"><button class="primary" id="uploadDp">Upload DP</button><button class="primary" id="uploadBg">Upload background</button><button id="resetBg">Reset animated blue background</button><label class="chip"><input type="checkbox" id="motionToggle" checked> Motion effects</label></div></div>
+<div class="actions"><button id="signOut">Sign out</button></div>
+</div></div></div>
+<div class="toast" id="toast"></div>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import { getAuth, onAuthStateChanged, signInWithEmailAndPassword, signOut as firebaseSignOut } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+import { getFirestore, doc, getDoc, onSnapshot, setDoc } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+import { getStorage, ref, uploadBytes, getDownloadURL } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-storage.js";
+import { getFunctions, httpsCallable } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-functions.js";
+
+/* Paste your Firebase web config here after creating the Firebase project. */
+const firebaseConfig = {
+  apiKey: "PASTE_FIREBASE_API_KEY",
+  authDomain: "PASTE_PROJECT.firebaseapp.com",
+  projectId: "PASTE_PROJECT_ID",
+  storageBucket: "PASTE_PROJECT.firebasestorage.app",
+  appId: "PASTE_FIREBASE_APP_ID"
+};
+const configured = !Object.values(firebaseConfig).some(v=>String(v).includes("PASTE_"));
+let app,auth,db,storage,functions,profileRef,unsubscribe;
+const defaults = {name:"YOUR GAMING NAME",handle:"yourusername",location:"Your location",status:"ONLINE",mood:"Your short status or personal motto goes here.",bio:"A player. A creator. A story still being written.",game:"GAMING PROFILE",expBadge:"EXPERIENCE: ADD YOUR JOURNEY",experience:"Add your games, roles, teams, milestones and experience here.",about:"Your introduction will appear here.",avatar:"",background:"",socials:[{label:"Discord",value:"Add your Discord username",url:""},{label:"YouTube",value:"Your channel",url:"https://youtube.com/@jaymikgamerzofficial"},{label:"Game ID",value:"Add your in-game ID",url:""}],headlines:[]};
+let data={...defaults},editingIndex=-1,isAdmin=false,firstAdmin=false;
+const $=id=>document.getElementById(id);
+function toast(msg){$("toast").textContent=msg;$("toast").style.display="block";setTimeout(()=>$("toast").style.display="none",2800)}
+function safeUrl(url){try{const u=new URL(url);return ["https:","http:"].includes(u.protocol)?u.href:""}catch{return ""}}
+function render(){
+ $("displayName").textContent=data.name||defaults.name;$("bio").textContent=data.bio||"";$("gameChip").textContent=data.game||"GAMING";$("experienceChip").textContent=data.expBadge||"";
+ $("experience").textContent=data.experience||"";$("aboutText").textContent=data.about||"";
+ $("handleText").textContent=data.handle||data.name||"player";$("locationText").textContent=data.location||"";
+ $("statusText").textContent=data.status||"ONLINE";$("moodText").textContent=data.mood||"";
+ if(data.avatar){$("miniAvatar").src=data.avatar;$("miniAvatar").style.display="block";$("miniFallback").classList.add("hidden")}else{$("miniAvatar").removeAttribute("src");$("miniAvatar").style.display="none";$("miniFallback").textContent=(data.name||"P").charAt(0).toUpperCase();$("miniFallback").classList.remove("hidden")}
+ $("avatarFallback").textContent=(data.name||"P").trim().charAt(0).toUpperCase();
+ if(data.avatar){$("avatar").src=data.avatar;$("avatar").style.display="block";$("avatarFallback").classList.add("hidden")}else{$("avatar").removeAttribute("src");$("avatar").style.display="none";$("avatarFallback").classList.remove("hidden")}
+ const list=$("headlineList");list.innerHTML="";(data.headlines||[]).forEach(h=>{const el=document.createElement("article");el.className="panel headline-card";const tag=document.createElement("div");tag.className="tag";tag.textContent=h.category||"UPDATE";const title=document.createElement("h3");title.textContent=h.title||"Untitled";const p=document.createElement("p");p.textContent=h.content||"";el.append(tag,title,p);list.append(el)});
+ const socials=$("socialList");socials.innerHTML="";(data.socials||[]).forEach(s=>{const a=document.createElement("a");a.className="social";const url=safeUrl(s.url||"");if(url){a.href=url;a.target="_blank";a.rel="noopener noreferrer"}else{a.href="#";a.addEventListener("click",e=>e.preventDefault())}const symbol=document.createElement("div");symbol.className="social-symbol";const label=(s.label||"Social").toLowerCase();symbol.textContent=label.includes("discord")?"◉":label.includes("youtube")?"▶":label.includes("instagram")?"◎":label.includes("spotify")?"♫":label.includes("telegram")?"➤":label.includes("tiktok")?"♪":(s.label||"S").trim().charAt(0).toUpperCase();symbol.setAttribute("aria-label",s.label||"Social");a.append(symbol);a.title=(s.label||"Social")+" · "+(s.value||"");socials.append(a)});
+ if(data.background){document.body.style.backgroundImage=`linear-gradient(#04101bd9,#04101bd9),url("${data.background.replaceAll('"','%22')}")`;document.body.style.backgroundSize="cover";document.body.style.backgroundAttachment="fixed"}else{document.body.style.backgroundImage=""}
+}
+function setTab(tab){document.querySelectorAll(".admin-tabs button").forEach(b=>b.classList.toggle("active",b.dataset.tab===tab));document.querySelectorAll(".admin-pane").forEach(p=>p.classList.toggle("active",p.id==="pane-"+tab))}
+document.querySelectorAll(".admin-tabs button").forEach(b=>b.addEventListener("click",()=>setTab(b.dataset.tab)));
+$("adminOpen").onclick=()=>$("adminOverlay").classList.add("open");$("closeAdmin").onclick=()=>$("adminOverlay").classList.remove("open");
+$("adminOverlay").addEventListener("click",e=>{if(e.target===$("adminOverlay"))$("adminOverlay").classList.remove("open")});
+$("year").textContent=new Date().getFullYear();
+if(!configured){$("authNotice").textContent="Setup required: add your Firebase web configuration in index.html, deploy the Firebase Functions and security rules, then reload. The public profile preview works, but online sync and admin login are disabled."; $("signIn").disabled=true;$("createAdmin").disabled=true}
+else{
+ app=initializeApp(firebaseConfig);auth=getAuth(app);db=getFirestore(app);storage=getStorage(app);functions=getFunctions(app);profileRef=doc(db,"site","profile");
+ // Unique browser visitor counter: one counted visit per browser profile.
+ const visitorKey="profile_visitor_id_v1";
+ let visitorId=localStorage.getItem(visitorKey);
+ if(!visitorId){visitorId=(crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random().toString(36).slice(2));localStorage.setItem(visitorKey,visitorId)}
+ const analyticsRef=doc(db,"analytics","public");
+ onSnapshot(analyticsRef,snap=>{$("viewerCount").textContent=snap.exists()?Number(snap.data().views||0).toLocaleString():"0"});
+ httpsCallable(functions,"recordProfileView")({visitorId}).catch(()=>{});
+ onSnapshot(profileRef,snap=>{if(snap.exists()){data={...defaults,...snap.data()};render();}else render()});
+ onAuthStateChanged(auth,async user=>{isAdmin=false;$("dashboard").classList.toggle("hidden",!user);$("authArea").classList.toggle("hidden",!!user);if(user){try{const token=await user.getIdTokenResult(true);isAdmin=token.claims.admin===true;if(!isAdmin){await firebaseSignOut(auth);toast("This account is not an administrator.");return}$("adminStatus").textContent="Signed in as "+user.email+" • Online sync active";fillForms()}catch(e){toast(e.message)}}});
+ $("signIn").onclick=async()=>{try{await signInWithEmailAndPassword(auth,$("authEmail").value,$("authPassword").value)}catch(e){toast(e.message)}};
+ $("createAdmin").onclick=async()=>{try{const code=$("bootstrapCode").value;if(!code)throw Error("Enter the one-time setup code.");const fn=httpsCallable(functions,"bootstrapFirstAdmin");const result=await fn({email:$("authEmail").value,password:$("authPassword").value,bootstrapCode:code});toast(result.data.message||"First administrator created. Sign in now.")}catch(e){toast(e.message)}};
+}
+function fillForms(){ $("fName").value=data.name||"";$("fHandle").value=data.handle||"";$("fLocation").value=data.location||"";$("fStatus").value=data.status||"ONLINE";$("fMood").value=data.mood||"";$("fBio").value=data.bio||"";$("fGame").value=data.game||"";$("fExpBadge").value=data.expBadge||"";$("fExperience").value=data.experience||"";$("fAbout").value=data.about||"";renderSocialFields();renderHeadlineEditor()}
+async function saveData(){if(!isAdmin)throw Error("Administrator access required.");await setDoc(profileRef,data);toast("Saved and synced online.");}
+$("saveProfile").onclick=async()=>{try{Object.assign(data,{name:$("fName").value,handle:$("fHandle").value,location:$("fLocation").value,status:$("fStatus").value,mood:$("fMood").value,bio:$("fBio").value,game:$("fGame").value,expBadge:$("fExpBadge").value,experience:$("fExperience").value,about:$("fAbout").value});await saveData()}catch(e){toast(e.message)}};
+function renderSocialFields(){const root=$("socialFields");root.innerHTML="";(data.socials||[]).forEach((s,i)=>{const wrap=document.createElement("div");wrap.className="field";const label=document.createElement("label");label.textContent="Social / ID "+(i+1);const name=document.createElement("input");name.placeholder="Platform name";name.value=s.label||"";name.dataset.i=i;name.dataset.k="label";const value=document.createElement("input");value.placeholder="Username / ID";value.value=s.value||"";value.dataset.i=i;value.dataset.k="value";const url=document.createElement("input");url.placeholder="Profile URL (optional)";url.value=s.url||"";url.dataset.i=i;url.dataset.k="url";const del=document.createElement("button");del.className="small";del.textContent="Remove";del.onclick=()=>{data.socials.splice(i,1);renderSocialFields()};wrap.append(label,name,value,url,del);root.append(wrap)})}
+$("addSocial").onclick=()=>{data.socials.push({label:"New platform",value:"",url:""});renderSocialFields()};
+$("saveSocial").onclick=async()=>{try{document.querySelectorAll("#socialFields input").forEach(el=>{data.socials[+el.dataset.i][el.dataset.k]=el.value});await saveData()}catch(e){toast(e.message)}};
+function renderHeadlineEditor(){const root=$("headlineEditor");root.innerHTML="";(data.headlines||[]).forEach((h,i)=>{const row=document.createElement("div");row.className="item-row";const d=document.createElement("div");const b=document.createElement("strong");b.textContent=h.title;const sm=document.createElement("small");sm.textContent=h.category||"UPDATE";d.append(b,sm);const actions=document.createElement("div");const edit=document.createElement("button");edit.className="small";edit.textContent="Edit";edit.onclick=()=>{editingIndex=i;$("hTitle").value=h.title;$("hCategory").value=h.category;$("hContent").value=h.content;$("addHeadline").textContent="Save changes";$("cancelHeadline").classList.remove("hidden")};const del=document.createElement("button");del.className="small";del.textContent="Delete";del.onclick=async()=>{data.headlines.splice(i,1);renderHeadlineEditor();await saveData()};actions.append(edit,del);row.append(d,actions);root.append(row)})}
+$("addHeadline").onclick=async()=>{try{const h={title:$("hTitle").value.trim(),category:$("hCategory").value.trim(),content:$("hContent").value.trim()};if(!h.title||!h.content)throw Error("Add a title and content.");if(editingIndex>=0)data.headlines[editingIndex]=h;else data.headlines.unshift(h);editingIndex=-1;$("hTitle").value=$("hCategory").value=$("hContent").value="";$("addHeadline").textContent="Add headline";$("cancelHeadline").classList.add("hidden");renderHeadlineEditor();await saveData()}catch(e){toast(e.message)}};
+$("cancelHeadline").onclick=()=>{editingIndex=-1;$("hTitle").value=$("hCategory").value=$("hContent").value="";$("addHeadline").textContent="Add headline";$("cancelHeadline").classList.add("hidden")};
+async function compressImage(file){if(!file.type.startsWith("image/"))throw Error("Choose an image or GIF.");if(file.type==="image/gif"){if(file.size>5*1024*1024)throw Error("GIF must be 5 MB or smaller for mobile performance.");return file}if(file.size>15*1024*1024)throw Error("Image must be 15 MB or smaller.");const bitmap=await createImageBitmap(file);const scale=Math.min(1,1600/Math.max(bitmap.width,bitmap.height));const canvas=document.createElement("canvas");canvas.width=Math.round(bitmap.width*scale);canvas.height=Math.round(bitmap.height*scale);canvas.getContext("2d").drawImage(bitmap,0,0,canvas.width,canvas.height);return await new Promise(resolve=>canvas.toBlob(blob=>resolve(new File([blob],file.name.replace(/\.\w+$/,".webp"),{type:"image/webp"})),"image/webp",.82))}
+async function upload(file,kind){if(!isAdmin)throw Error("Administrator access required.");if(!file)throw Error("Choose a file first.");const compact=await compressImage(file);const path=`profile-media/${auth.currentUser.uid}/${kind}-${Date.now()}-${compact.name}`;const storageRef=ref(storage,path);await uploadBytes(storageRef,compact,{contentType:compact.type});return await getDownloadURL(storageRef)}
+$("uploadDp").onclick=async()=>{try{const url=await upload($("dpFile").files[0],"avatar");data.avatar=url;await saveData();render()}catch(e){toast(e.message)}};
+$("uploadBg").onclick=async()=>{try{const url=await upload($("bgFile").files[0],"background");data.background=url;await saveData();render()}catch(e){toast(e.message)}};
+$("resetBg").onclick=async()=>{try{data.background="";await saveData();render()}catch(e){toast(e.message)}};
+$("motionToggle").onchange=e=>document.body.classList.toggle("reduce-motion",!e.target.checked);
+$("signOut").onclick=()=>firebaseSignOut(auth);
+</script>
+</body></html>
